@@ -2,7 +2,7 @@
 This is the syscall in charge of the opening and creation of semaphores
 
 # Signature
-`int disastros_openSemaphore(int semaphore_id, int oflag);`
+`int disastros_openSemaphore(int semaphore_id, int oflag);`  
 `int disastros_openSemaphore(int semaphore_id, int oflag, int count);`
 
 # Description
