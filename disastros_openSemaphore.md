@@ -1,5 +1,5 @@
 # Excerpt
-This is the syscall in charge of the opening and creation of semaphores
+This is the syscall in charge of the opening and the creation of semaphores
 
 # Signature
 `int disastros_openSemaphore(int semaphore_id, int oflag);`  
