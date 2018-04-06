@@ -1,1 +1,0 @@
-Created by [@andrea_tulimiero](https://github.com/andreatulimiero)
