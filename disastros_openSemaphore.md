@@ -17,3 +17,6 @@ If everything goes smooth the `(int) descriptor` of the `Semaphore` is returned
 
 ### Notes
 If `count` is specified but `DSOS_CREATE` is not, it will totally be ignored
+
+#### Assigned to 
+[@andrea_tulimiero](https://github.com/andreatulimiero)
