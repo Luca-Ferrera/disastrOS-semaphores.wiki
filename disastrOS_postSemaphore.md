@@ -1,5 +1,5 @@
 # Excerpt
-This is the syscall in charge of the signal operation on semaphores
+This is the syscall in charge of the __signal__ operation on semaphores
 
 # Signature
 `int disastrOS_postSemaphore(int sem_fd)`
